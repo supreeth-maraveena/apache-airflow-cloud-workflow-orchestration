@@ -3,4 +3,3 @@ pandas
 requests
 python-dotenv
 databricks-sdk
-apache-airflow-providers-amazon
